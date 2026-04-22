@@ -1,0 +1,2 @@
+Spring Boot sử dụng cơ chế Dependency Management (BOM) để tự động quản lý phiên bản các thư viện.
+Vì vậy, khi thêm các thư viện thuộc hệ sinh thái Spring, lập trình viên không cần khai báo version, giúp tránh xung đột và đảm bảo tính tương thích.
